@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FF6B35">
+    <title>Food2Suit | Contact Us</title>
+    <link rel="stylesheet" href="public-site.css">
+    <script src="public-site.js" defer></script>
+</head>
+<body class="contact-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner content-width">
+            <a href="index.html" class="brand"><span>Food2Suit</span><small>Everything Food</small></a>
+            <nav class="desktop-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="index.html#featured-dishes">Menu</a>
+                <a href="contact.html" aria-current="page">Contact Us</a>
+            </nav>
+            <button type="button" class="public-theme-toggle" data-theme-toggle aria-label="Switch color theme"><span aria-hidden="true">◐</span></button>
+        </div>
+    </header>
+    <main id="main-content" class="contact-main content-width">
+        <p class="public-kicker">We’re here to help</p>
+        <h1>Contact Food2Suit</h1>
+        <div class="contact-layout">
+            <form id="contact-form" aria-labelledby="enquiry-title">
+                <h2 id="enquiry-title">Place an order or send an enquiry</h2>
+                <p>Tell us what you would like to order. We will contact you to confirm availability, the total, and delivery or pickup details.</p>
+                <label for="contact-name">Full name</label>
+                <input id="contact-name" name="name" required autocomplete="name" placeholder="Full name">
+                <label for="contact-email">Your email address</label>
+                <input id="contact-email" name="email" required type="email" autocomplete="email" placeholder="Your email address">
+                <label for="contact-phone">Phone number</label>
+                <input id="contact-phone" name="phone" required type="tel" autocomplete="tel" placeholder="Phone number">
+                <label for="contact-message">Order details or enquiry</label>
+                <textarea id="contact-message" name="message" required rows="5" placeholder="Tell us which dishes you would like, quantities, and your preferred delivery or pickup time."></textarea>
+                <button type="submit" class="primary-button">Continue in email</button>
+                <p id="contact-status" aria-live="polite">Opens your email app with your enquiry filled in. Send the email there to place your request.</p>
+            </form>
+            <aside class="contact-details" aria-labelledby="contact-details-title">
+                <h2 id="contact-details-title">Contact details</h2>
+                <address>
+                    <div><p>Email enquiries</p><a id="email" href="mailto:food2suit.gh@gmail.com">food2suit.gh@gmail.com</a></div>
+                    <div><p>Hotline</p><a id="phone" href="tel:0597528788">0597528788</a></div>
+                    <div><p>Kitchen headquarters</p><span id="address">Black Satellite Street, Accra, Ghana</span></div>
+                </address>
+            </aside>
+        </div>
+    </main>
+</body>
+</html>
